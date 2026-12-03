@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PawTag | Cat Profile</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to cat profile</a>
+
+  <main id="main-content" class="page-shell" tabindex="-1">
+    <article class="card pet-card">
+      <img
+        id="cat-photo"
+        class="pet-photo"
+        src="assets/cat.jpg"
+        alt="Black shorthair cat resting in sunlight by a window"
+        width="1200"
+        height="1200"
+        fetchpriority="high"
+      >
+
+      <div class="pet-body">
+        <header class="pet-header">
+          <div class="pet-brand-row">
+            <span class="brand-pill">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8.5 5.2a2.1 2.1 0 1 1-4.2 0 2.1 2.1 0 0 1 4.2 0Zm4.9-1.4a2.1 2.1 0 1 1-4.2 0 2.1 2.1 0 0 1 4.2 0Zm6.3 1.4a2.1 2.1 0 1 1-4.2 0 2.1 2.1 0 0 1 4.2 0ZM5.6 10.6a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm16.8 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM12 9.4c3.4 0 6.2 3.1 6.2 6.3 0 2.4-1.8 4.1-3.9 4.1-.9 0-1.6-.3-2.3-.3s-1.4.3-2.3.3c-2.1 0-3.9-1.7-3.9-4.1 0-3.2 2.8-6.3 6.2-6.3Z"/>
+              </svg>
+              <span>PawTag</span>
+            </span>
+            <span class="status-badge">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5"/>
+              </svg>
+              <span>Verified Pet ID</span>
+            </span>
+          </div>
+          <h1 class="pet-name">Cat Profile</h1>
+          <p class="pet-subtitle">If you found this cat, please reach out to the owner below.</p>
+        </header>
+
+        <dl class="pet-details">
+          <div class="detail-item">
+            <svg class="detail-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21a8 8 0 0 0-16 0"/>
+              <circle cx="12" cy="8" r="4"/>
+            </svg>
+            <dt>Owner Name</dt>
+            <dd id="owner-name">Cat Owner</dd>
+          </div>
+
+          <div class="detail-item">
+            <svg class="detail-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <dt>Owner Number</dt>
+            <dd><a class="detail-link" href="tel:03223722820">03223722820</a></dd>
+          </div>
+
+          <div class="detail-item">
+            <svg class="detail-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <dt>Home Address</dt>
+            <dd id="home-address">F Block House 37</dd>
+          </div>
+        </dl>
+
+        <p id="copy-status" class="status-line" role="status" aria-live="polite"></p>
+      </div>
+
+      <footer class="actions actions--start">
+        <a class="btn btn--primary" href="tel:03223722820">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>Call Owner</span>
+        </a>
+        <button id="copy-address-btn" class="btn" type="button">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+          <span>Copy Address</span>
+        </button>
+        <a class="btn" href="index.html">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7"/>
+            <rect x="14" y="3" width="7" height="7"/>
+            <rect x="3" y="14" width="7" height="7"/>
+            <path d="M14 14h3v3h-3zM20 14v7h-7"/>
+          </svg>
+          <span>View QR Code</span>
+        </a>
+      </footer>
+    </article>
+  </main>
+
+  <script src="js/cat-page.js"></script>
+</body>
+</html>
