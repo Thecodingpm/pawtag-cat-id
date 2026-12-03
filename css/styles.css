@@ -176,8 +176,9 @@ svg {
 .pet-photo {
   inline-size: 100%;
   block-size: auto;
-  aspect-ratio: 1;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
+  object-position: center 30%;
   border-radius: var(--radius-inner);
   border: 1px solid var(--border-subtle);
   background-color: var(--bg-subtle);
